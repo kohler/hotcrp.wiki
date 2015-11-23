@@ -25,15 +25,11 @@
 
 ## Schema ##
 
-- [ ] Review round should be Review tags
-- [ ] InnoDB rather than MyISAM
 - [ ] Make sure .htaccess files work with Require as well as Deny
 
 ## Visual appearance ##
 
-- [ ] Top considered ugly.
 - [ ] New logo: Paper with flaming review bubble?
-- [ ] Top strip in dark red
 - [ ] Links to home and (for chairs) settings
 
 ### Paper strip ###
@@ -42,25 +38,21 @@
 - [ ] "Follow" is a button?
 - [ ] Is there a good "Edit" image rather than button?
 - [ ] "Edit" button for paper strip rather than folds
-- [ ] "Your rank": kill "(context)" link, maybe kill "(all)" link
 - [ ] "(shown only to PC reviewers)" etc. visibility should be bar-separated, not parenthesized.
 - [ ] Comment edit links shouldn't reload the page
 - [ ] "All reviews" links should say "Main"
-- [ ] "(?)" score info links should maybe say "1-3 scale" or at least not be blue
-- [ ] Why do the paper areas ("Abstract", etc.) have a background color?
 - [ ] Maybe a separate little area with links for "main", "edit", "review", "assign", on left-hand side
 - [ ] Review ratings appear in review region, above review itself (don't overload the review region)
 - [ ] "None" for Discussion lead/Shepherd/Paper manager fold to nothing
 
 ### Paper list ###
 
-- [ ] Rows gain "#p45" anchors
 - [ ] If anchor is selected, highlight that row
 - [ ] Edit pads have arrows on them, not dots
 
 ### Tags ###
 
-- [ ] Tag completion is clickable, gains keyboard shortcuts
+- [ ] Tag completion gains keyboard shortcuts
 - [ ] Remove "?" superscript help link in paper list
 
 ## Behavior ##
