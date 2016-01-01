@@ -50,16 +50,6 @@
 - [ ] If anchor is selected, highlight that row
 - [ ] Edit pads have arrows on them, not dots
 
-### Tags ###
-
-- [ ] Tag completion gains keyboard shortcuts
-- [ ] Remove "?" superscript help link in paper list
-
-## Behavior ##
-
-- [ ] Inform users about [j]/[k]
-- [ ] [t] to edit tags
-
 ## Old TODO ##
 
 - When reviewers update their reviews, all we get is an email that the
@@ -221,15 +211,6 @@
   the conference website. Did I miss how to do this? [Stephanie
   Weirich]
 
-- HotCRP already has the very lovely "conflict" keyword, but I think
-  it might be nice to have two more keywords:
-
-  "pref": e.g., "pref:<0" to find papers where an assigned reviewer
-  has expressed a preference <0
-
-  "topicpref": likewise, but for an assigned reviewer's topic preferences
-  (e.g., "topicpref:<0" for low, "topicprof:>0" for high) [Jeff Mogul]
-
 - it would be really nice if email replies to comments became comments.
   yes, there is an auth/anti-spam issue.  but you know the emails of the
   reviewer set.
@@ -237,13 +218,6 @@
   all real noc ticketing systems do this.  it's a users' expectation that,
   if i receive an email and respond to it, the response will have the same
   level of distribution as the message to which one is responding. [Randy Bush]
-
-- 4) partition papers into sub-groups and then sorting the sub-groups based
-  on some criteria.  this comes from when we were formulating the
-  discussion order by first separating papers into different groups, and
-  then sorting the papers within the group.  we did this by first tagging
-  papers into a group and then sorting within that group. [Geoff Voelker /
-  KK Ramakrishnan]
 
 - It would be nice if the To: choice in the Send Mail function allowed me
   to select "Reviewers with no preferences" (or perhaps "PC members with no
@@ -278,14 +252,6 @@
   PC dinner will be if we keep spending so many minutes per paper,
   etc. [Jeff Mogul]
 
-- I am using your software as part of the program committee of PETS2010. I
-  really like it, easy to use and convenient. However, I am missing the
-  option of being notified when new reviews (for my assigned papers, or
-  others) are input in the system -- there is the option of being notified
-  of the comments, but not the reviews. [Carmela Troncoso]
-
-- Chair searches do not display chair scores by default [Jane-Ellen Long]
-
 - It would be great to be able to assign reviews manually, but then ask the
   system to look for swaps that would make both reviewers happier according
   to their preferences. I'd want to be able to confirm one swap at a
@@ -293,8 +259,6 @@
 
 - Visually or in search differentiate external review scores from PC review
   scores [Casey Henderson/Adam Moskowitz].
-
-- string options
 
 - When external reviewers submit their reviews, it might be a good idea to
   inform the requesting PC member that the review has been
