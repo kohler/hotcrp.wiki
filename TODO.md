@@ -527,10 +527,7 @@ Format checker: This worked really nicely.  But ...
 4. The "manual by PC member" page gives no indication of discussion
   leads. [John Wilkes]
 
-- static HTML snapshot
-
 - entry to identify presenting author
-- Matthew Frank: local hill climbing for auto assignment
 
 Minor features
 - Search: Assignments & conflicts: [External reviewer]
