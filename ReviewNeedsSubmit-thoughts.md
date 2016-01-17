@@ -10,8 +10,16 @@ We may want to support review "phases", where a reviewer submits more than one r
 * `1`: The review is unsubmitted, and submission is expected.
 * `-1`: This review is a secondary review, and its author has delegated to an external or PC review, but that delegated review is not completed.
 
-`reviewNeedsSubmit` is used for two purposes.
+`reviewNeedsSubmit` is interpreted in combination with `Paper.timeSubmitted` and `reviewSubmitted`.
 
-1. Counting whether a review has been “started.” This information is shown to users. A review is “started” if `reviewNeedsSubmit>=0`
+The following combinations of `reviewNeedsSubmit` and `reviewSubmitted` are found in the wild.
+
+* `0`, non-`null`: The review is submitted.
+* `1`, `null`: The review is not submitted and its submission is expected. If the review is secondary, then it has not been delegated.
+* `0`, `null`: The review is secondary, it is not submitted, and one of the delegated reviews has been submitted.
+* `-1`, `null`: The review is secondary, it is not submitted, it has been delegated, but none of the delegates have submitted.
+
+`reviewNeedsSubmit` is used for several purposes.
+
+1. Counting whether a review has been “started.” This information is shown to users. A review is “started” if `reviewNeedsSubmit>=0`, which holds for all reviews *except* delegated reviews where none of the delegates have submitted.
 2. Counting whether a review is expected. This information is shown to reviewers. (“Reviews are overdue.”)
-3. To distinguish 
