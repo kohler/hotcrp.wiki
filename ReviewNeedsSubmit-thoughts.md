@@ -23,3 +23,10 @@ The following combinations of `reviewNeedsSubmit` and `reviewSubmitted` are foun
 
 1. Counting whether a review has been “started.” This information is shown to users. A review is “started” if `reviewNeedsSubmit>=0`, which holds for all reviews *except* delegated reviews where none of the delegates have submitted.
 2. Counting whether a review is expected. This information is shown to reviewers. (“Reviews are overdue.”)
+3. Describing whether a review is delegated. The review is delegated if `reviewSubmitted is NULL` and `reviewNeedsSubmit<=0`.
+
+`reviewNeedsSubmit` is obtained from a complex join and is therefore difficult to keep up to date. It is probably incorrect when a review changes state (e.g. secondary to primary, primary to secondary). It was incorrect for deeper reasons previously (we didn't track `requestedBy` across the chair-approval process).
+
+# `reviewNeedsSubmit` alternatives
+
+* Count of submitted delegates.
