@@ -35,3 +35,4 @@ The following combinations of `reviewNeedsSubmit` and `reviewSubmitted` are foun
 * `Paper.numReviewsExpected`.
 * `PaperReview.numRequests` + `PaperReview.reviewProvided` + `Paper.numReviewsExpected`?
   * `Paper.numReviewsExpected` = `count(paperReviewId) where reviewType≠3 or reviewSubmitted is not null or numRequests=0`?
+  * `PaperReview.numRequests` is an intermediate join to simplify `Paper.numReviewsExpected` maintenance.
