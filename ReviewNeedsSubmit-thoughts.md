@@ -29,4 +29,7 @@ The following combinations of `reviewNeedsSubmit` and `reviewSubmitted` are foun
 
 # `reviewNeedsSubmit` alternatives
 
-* Count of submitted delegates.
+* Count of submitted delegates. Advantage: this works across all review types. Disadvantage: it doesn't help answer many important questions.
+* `reviewProvided`: 1 if `reviewSubmitted` or delegate submitted, 0 otherwise. Advantage: corresponds to the bit we want to include in `PaperUser` eventually; it matches up with permissions uses. Disadvantage: lose the information corresponding to `reviewNeedsSubmit<0`.
+* `reviewProvided` + `reviewExpected`.
+* `Paper.numReviewsExpected`.
