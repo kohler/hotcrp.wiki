@@ -33,3 +33,5 @@ The following combinations of `reviewNeedsSubmit` and `reviewSubmitted` are foun
 * `reviewProvided`: 1 if `reviewSubmitted` or delegate submitted, 0 otherwise. Advantage: corresponds to the bit we want to include in `PaperUser` eventually; it matches up with permissions uses. Disadvantage: lose the information corresponding to `reviewNeedsSubmit<0`.
 * `reviewProvided` + `reviewExpected`.
 * `Paper.numReviewsExpected`.
+* `PaperReview.numRequests` + `PaperReview.reviewProvided` + `Paper.numReviewsExpected`?
+  * `Paper.numReviewsExpected` = `count(paperReviewId) where reviewType≠3 or reviewSubmitted is not null or numRequests=0`?
